@@ -34,10 +34,6 @@ For 6‑DoF datasets, a short GT source note is included in prose.
   <kbd>VPR</kbd> <kbd>2-3DoF</kbd> <kbd>real</kbd> <kbd>UAV↔sat</kbd> <kbd>RGB</kbd><br>
   [\[arXiv\]](https://arxiv.org/abs/2002.12186) · [\[ACM\]](https://dl.acm.org/doi/10.1145/3394171.3413896) · [\[Project\]](https://github.com/layumi/University1652-Baseline)<br>
 
-- **WildNav** (arXiv 2022) — wilderness UAV nadir images localized against open‑source satellite maps (Finland).<br>
-  <kbd>TRN</kbd> <kbd>2-3DoF</kbd> <kbd>real</kbd> <kbd>UAV↔sat</kbd> <kbd>RGB</kbd><br>
-  [\[arXiv\]](https://arxiv.org/abs/2210.09727) · [\[Project\]](https://github.com/TIERS/wildnav)<br>
-
 - **Boson‑Nighttime** (IROS 2023) — nighttime thermal UAV queries matched to RGB satellite tiles, ~50k pairs.<br>
   <kbd>VPR</kbd> <kbd>TRN</kbd> <kbd>2-3DoF</kbd> <kbd>real</kbd> <kbd>UAV↔sat</kbd> <kbd>thermal</kbd><br>
   [\[arXiv\]](https://arxiv.org/abs/2306.02994) · [\[IEEE\]](https://ieeexplore.ieee.org/document/10342068) · [\[Project\]](https://github.com/arplaboratory/satellite-thermal-geo-localization)<br>
@@ -428,22 +424,18 @@ Listed for the sensor; some are not flight data.
 
 - **AnyVisLoc Benchmark** (CVPR 2026 Findings) — unified AVL benchmark on AnyVisLoc + prior datasets; introduces PDM@K.<br>
   [\[arXiv\]](https://arxiv.org/abs/2503.10692) · [\[Project\]](https://github.com/UAV-AVL/Benchmark)<br>
-- **UAVPairs** (arXiv 2025) — match pair retrieval benchmark for large‑scale UAV images; 21.6k images, 30 scenes, SfM‑derived geometric similarity.<br>
-  <kbd>VPR</kbd> <kbd>2-3DoF</kbd> <kbd>real</kbd> <kbd>RGB</kbd><br>
-  [\[arXiv\]](https://arxiv.org/abs/2505.22098)<br>
+- **UAVPairs** (ISPRS J. 2025) — match pair retrieval benchmark for large‑scale UAV images; 21.6k images, 30 scenes, SfM‑derived geometric similarity.<br>
+  <kbd>VPR</kbd> <kbd>real</kbd> <kbd>RGB</kbd><br>
+  [\[arXiv\]](https://arxiv.org/abs/2505.22098) · [\[ISPRS\]](https://doi.org/10.1016/j.isprsjprs.2025.09.008) · [\[Project\]](https://github.com/json87/UAVPairs) · [\[Dataset\]](https://data.mendeley.com/datasets/2x67rch5ys/2)<br>
 - **Aerial VPR Survey** (arXiv 2024) — comprehensive survey on visual place recognition for aerial imagery.<br>
   [\[arXiv\]](https://arxiv.org/abs/2406.00885) · [\[Project\]](https://github.com/prime-slam/aero-vloc)<br>
 ---
 
 ## Planetary / Analog
 
-- **Synthetic Lunar / LUNA** (IROS 2019) — massive Unreal‑Engine Moon TRN dataset (2.4M surface views ↔ 600k orbital tiles).<br>
-  <kbd>TRN</kbd> <kbd>2-3DoF</kbd> <kbd>synth</kbd> <kbd>space↔sat</kbd> <kbd>RGB</kbd><br>
-  [\[IEEE\]](https://ieeexplore.ieee.org/document/8968124/) · [\[Dataset\]](http://moonbench.space/)<br>
-
 - **INSANE** (IJRR 2024) — multi‑sensor MAV dataset with Mars‑analog outdoor flights.<br>
   <kbd>VO/SLAM</kbd> <kbd>6DoF-traj</kbd> <kbd>real</kbd> <kbd>RGB+IMU</kbd><br>
-  [\[arXiv\]](https://arxiv.org/abs/2210.09114) · [\[IJRR\]](https://journals.sagepub.com/doi/10.1177/02783649241227245) · [\[Dataset\]](https://sst.aau.at/cns/datasets) · [\[Download\]](https://kilthub.cmu.edu/articles/dataset/Data_Collected_with_Package_Delivery_Quadcopter_Drone/12683453/1)<br>
+  [\[arXiv\]](https://arxiv.org/abs/2210.09114) · [\[IJRR\]](https://journals.sagepub.com/doi/10.1177/02783649241227245) · [\[Dataset\]](https://www.aau.at/en/smart-systems-technologies/control-of-networked-systems/datasets/insane-dataset/)<br>
 
 - **JointLoc** (IROS 2024) — planetary UAV localization dataset (mostly sim, small Ingenuity subset).<br>
   <kbd>TRN</kbd> <kbd>VO/SLAM</kbd> <kbd>6DoF</kbd> <kbd>hybrid</kbd> <kbd>UAV↔sat</kbd> <kbd>RGB</kbd><br>
@@ -453,24 +445,24 @@ Listed for the sensor; some are not flight data.
   <kbd>VO/SLAM</kbd> <kbd>6DoF-traj</kbd> <kbd>synth</kbd> <kbd>RGB</kbd><br>
   [\[arXiv\]](https://arxiv.org/abs/2407.06512) · [\[Project\]](https://github.com/zqyu9/LuSNAR-dataset)<br>
 
-- **MARs / Luna‑1** (ECCV 2024) — Moon crater landmark recognition dataset (5,067 templates + 2,161 nav frames).<br>
-  <kbd>VPR</kbd> <kbd>2-3DoF</kbd> <kbd>synth</kbd> <kbd>space↔sat</kbd> <kbd>RGB</kbd><br>
-  [\[arXiv\]](https://arxiv.org/abs/2410.05182) · [\[Springer\]](https://link.springer.com/chapter/10.1007/978-3-031-73039-9_13) · [\[Project\]](https://droneslab.github.io/mars/)<br>
+- **MARs / Luna‑1** (ECCV 2024) — Moon crater landmark recognition dataset (5,067 templates + 2,161 nav frames with LRO spacecraft poses).<br>
+  <kbd>VPR</kbd> <kbd>6DoF</kbd> <kbd>synth</kbd> <kbd>space↔sat</kbd> <kbd>RGB</kbd><br>
+  [\[arXiv\]](https://arxiv.org/abs/2410.05182) · [\[Springer\]](https://link.springer.com/chapter/10.1007/978-3-031-73039-9_13) · [\[Project\]](https://droneslab.github.io/mars/) · [\[Code\]](https://github.com/droneslab/Luna-1) · [\[Dataset\]](https://drive.google.com/drive/folders/1LAKXcr60-Vmd53Lt1aAzd3X7QOAPynZC)<br>
 
 - **Martian‑Mars / MARTIAN** (arXiv 2025) — synthetic Mars rotorcraft TRN dataset rendered from HiRISE maps under diverse illumination.<br>
   <kbd>TRN</kbd> <kbd>6DoF</kbd> <kbd>synth</kbd> <kbd>UAV↔sat</kbd> <kbd>RGB</kbd><br>
   [\[arXiv\]](https://arxiv.org/abs/2502.09795) · [\[Project\]](https://github.com/nasa-jpl/martian) · [\[Code\]](https://github.com/nasa-jpl/mbl_mars) · [\[Dataset\]](https://doi.org/10.48577/jpl.7JFBOE)<br>
 
-- **WHU‑PA3D** (ISPRS 2025) — real planetary‑analog field dataset (Qaidam Basin) with handheld LiDAR + UAV imagery.<br>
-  <kbd>VO/SLAM</kbd> <kbd>6DoF-traj</kbd> <kbd>real</kbd> <kbd>RGB+LiDAR+IMU</kbd><br>
-  [\[ISPRS\]](https://doi.org/10.5194/isprs-archives-XLVIII-G-2025-725-2025)<br>
+- **WHU‑PA3D** (ISPRS 2025) — planetary‑analog field dataset (Qaidam Basin): 8 ground‑rover sequences (LiDAR, camera, IMU) and 22 UAV sequences with 6,334 RGB–thermal pairs. GT: PPK 6‑DoF trajectories for the rover; GNSS only for the UAV. Access by request form.<br>
+  <kbd>VO/SLAM</kbd> <kbd>6DoF-traj</kbd> <kbd>real</kbd> <kbd>RGB+LiDAR+IMU</kbd> <kbd>thermal</kbd><br>
+  [\[ISPRS\]](https://doi.org/10.5194/isprs-archives-XLVIII-G-2025-725-2025) · [\[Project\]](https://github.com/DCSI2022/WHU-PA3D)<br>
 
 - **CAVERS** (RA‑L 2026) — natural karst‑cave SLAM with RGB‑D, thermal, LiDAR and IMU in darkness and LED light (24 sequences); captured from the ground (handheld and rover), which does not matter in this setting. GT: motion capture.<br>
   <kbd>VO/SLAM</kbd> <kbd>6DoF-traj</kbd> <kbd>real</kbd> <kbd>RGB+LiDAR+IMU</kbd> <kbd>thermal</kbd><br>
   [\[arXiv\]](https://arxiv.org/abs/2604.15052) · [\[IEEE\]](https://ieeexplore.ieee.org/document/11661750) · [\[Project\]](https://github.com/spaceuma/cavers) · [\[Dataset\]](https://doi.org/10.5281/zenodo.19367714)<br>
 
 - **CRESENT‑365** (Astrodynamics 2026) — year‑long simulated lunar mapping orbit, 15k PANGU renders with varying sun angles for crater‑based navigation. GT: crater annotations and attitude quaternions (no separate position file).<br>
-  <kbd>TRN</kbd> <kbd>6DoF</kbd> <kbd>synth</kbd> <kbd>space↔sat</kbd> <kbd>RGB</kbd><br>
+  <kbd>TRN</kbd> <kbd>synth</kbd> <kbd>space↔sat</kbd> <kbd>RGB</kbd><br>
   [\[Springer\]](https://doi.org/10.1007/s42064-025-0294-0) · [\[arXiv\]](https://arxiv.org/abs/2509.20748) · [\[Dataset\]](https://zenodo.org/records/23021341)<br>
 
 - **ELOPE** (npj Space Exploration 2026) — 93 simulated event‑camera lunar descents (~3 km to 150 m) with IMU and rangefinder for egomotion estimation; test‑split position and velocity are withheld. GT: synthetic.<br>
