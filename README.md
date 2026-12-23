@@ -15,6 +15,7 @@ For 6‑DoF datasets, a short GT source note is included in prose.
 - [Novel Sensing Modalities](#novel-sensing-modalities)
 - [Benchmarks / Surveys](#benchmarks--surveys)
 - [Planetary / Analog](#planetary--analog)
+- [Announced (not yet released)](#announced-not-yet-released)
 - [Related (out of scope)](#related-out-of-scope)
 
 ## Legend
@@ -290,6 +291,10 @@ For 6‑DoF datasets, a short GT source note is included in prose.
   <kbd>VO/SLAM</kbd> <kbd>6DoF-traj</kbd> <kbd>real</kbd> <kbd>RGB+LiDAR+IMU</kbd> <kbd>thermal</kbd><br>
   [\[arXiv\]](https://arxiv.org/abs/2610.10359) · [\[Project\]](https://markus-42.github.io/multifly/) · [\[Dataset\]](https://huggingface.co/datasets/Fraunhofer-IVI-Ingolstadt/MultiFly)<br>
 
+- **SegFly / OccuFly** (ECCV 2026 / CVPR 2026) — one set of flights released two ways: nine scenes around Ingolstadt at 30–50 m, urban, industrial and rural, all seasons. OccuFly has 20k+ RGB samples with a camera pose and depth map per frame; SegFly reuses that imagery with 2D labels, GPS and flight angles in image metadata, and adds thermal for four scenes (15k RGB‑thermal pairs). Built for semantic perception; no IMU stream or reference maps seen. CC BY‑NC‑SA.<br>
+  <kbd>VO/SLAM</kbd> <kbd>6DoF-traj</kbd> <kbd>real</kbd> <kbd>RGB</kbd> <kbd>thermal</kbd><br>
+  [\[SegFly\]](https://arxiv.org/abs/2603.17920) · [\[Project\]](https://markus-42.github.io/publications/2026/segfly/) · [\[Dataset\]](https://huggingface.co/datasets/markus-42/SegFly) · [\[OccuFly\]](https://arxiv.org/abs/2512.20770) · [\[Project\]](https://markus-42.github.io/publications/2026/occufly/) · [\[Dataset\]](https://huggingface.co/datasets/markus-42/OccuFly)<br>
+
 - **PanoAir** (arXiv 2026) — panoramic UAV visual‑inertial SLAM: 17 sequences (15.8 km, day/night) with dual‑fisheye 30 Hz, IMU 1 kHz and RTK trajectories.<br>
   <kbd>VO/SLAM</kbd> <kbd>2-3DoF</kbd> <kbd>real</kbd> <kbd>RGB+IMU</kbd><br>
   [\[arXiv\]](https://arxiv.org/abs/2604.00852) · [\[Project\]](https://github.com/YYWumm/PanoAir) · [\[Dataset\]](https://drive.google.com/drive/folders/1bpEvIG8duxgAJkuRhN4_eMlmg634q-1l)<br>
@@ -474,6 +479,20 @@ Listed for the sensor; some are not flight data.
 - **ELOPE** (npj Space Exploration 2026) — 93 simulated event‑camera lunar descents (~3 km to 150 m) with IMU and rangefinder for egomotion estimation; test‑split position and velocity are withheld. GT: synthetic.<br>
   <kbd>VO/SLAM</kbd> <kbd>6DoF-traj</kbd> <kbd>synth</kbd> <kbd>events</kbd><br>
   [\[Springer\]](https://www.nature.com/articles/s44453-026-00033-0) · [\[Dataset\]](https://zenodo.org/records/15421707)<br>
+
+---
+
+## Announced (not yet released)
+
+Worth watching: the authors promise a release, but there is nothing to download yet.
+
+- **ObliqueUAV** (arXiv 2026) — real oblique UAV video (139 videos, 145k frames sampled at 1 fps, 149–255 m, pitch −41° to −27°) localized on satellite maps, with DSMs. GT: RTK/inertial poses. Release promised upon publication.<br>
+  <kbd>TRN</kbd> <kbd>VPR</kbd> <kbd>6DoF</kbd> <kbd>real</kbd> <kbd>UAV↔sat</kbd> <kbd>RGB</kbd><br>
+  [\[arXiv\]](https://arxiv.org/abs/2612.04930)<br>
+
+- **SkyPin** (Drones 2026) — UAV visible and thermal infrared imagery from eight environments for locating ground targets on 2.5D reference maps. GT: RTK coordinates of the targets. Dataset and code promised.<br>
+  <kbd>TRN</kbd> <kbd>2-3DoF</kbd> <kbd>real</kbd> <kbd>UAV↔ortho+DSM</kbd> <kbd>RGB</kbd> <kbd>thermal</kbd><br>
+  [\[MDPI\]](https://doi.org/10.3390/drones10070500)<br>
 
 ---
 
