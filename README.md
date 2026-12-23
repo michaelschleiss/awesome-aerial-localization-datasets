@@ -130,6 +130,10 @@ For 6‑DoF datasets, a short GT source note is included in prose.
   <kbd>VPR</kbd> <kbd>TRN</kbd> <kbd>2-3DoF</kbd> <kbd>real</kbd> <kbd>UAV↔sat</kbd> <kbd>RGB</kbd><br>
   [\[MDPI\]](https://doi.org/10.3390/rs17142408) · [\[Project\]](https://github.com/Arancew/RealUAV)<br>
 
+- **ContinuScenes** (NeurIPS 2026) — near‑nadir UAV images with aligned georeferenced maps: two re‑annotated UAV‑VisLoc scenes (1,506 images) and two Swiss scenes, Zurich and Zuchwil (6,364). Poses: position and heading.<br>
+  <kbd>VPR</kbd> <kbd>TRN</kbd> <kbd>2-3DoF</kbd> <kbd>real</kbd> <kbd>UAV↔sat</kbd> <kbd>RGB</kbd><br>
+  [\[arXiv\]](https://arxiv.org/abs/2611.29276) · [\[Project\]](https://github.com/ZhouWeikun/Continuloc) · [\[Dataset\]](https://huggingface.co/datasets/wk666/ContinuScenes)<br>
+
 ### Synthetic / digital‑twin / game
 
 - **VDUAV** (Sensors 2024) — digital‑twin nadir UAV↔satellite retrieval from real 3D city models, 12k images.<br>
@@ -197,6 +201,10 @@ For 6‑DoF datasets, a short GT source note is included in prose.
 - **ChangAnPark (RIM)** (Knowledge‑Based Systems 2026) — 2,383 real UAV queries against views rendered from an SfM mesh built about a year earlier; vegetation, water and seasonal change. GT: RTK position, orientation from image metadata. Access on manual approval, non‑commercial.<br>
   <kbd>VPR</kbd> <kbd>TRN</kbd> <kbd>6DoF</kbd> <kbd>hybrid</kbd> <kbd>RGB</kbd><br>
   [\[arXiv\]](https://arxiv.org/abs/2607.20116) · [\[Elsevier\]](https://doi.org/10.1016/j.knosys.2026.117027) · [\[Project\]](https://github.com/curious-energy/RIM) · [\[Dataset\]](https://huggingface.co/datasets/s7er/ChangAnPark)<br>
+
+- **TUM2TWIN** (ISPRS J. 2026) — TUM city campus with RTK‑georeferenced UAV photographs, aerial orthophoto, satellite data and LoD2/LoD3 building models. A digital‑twin benchmark, not packaged for localization.<br>
+  <kbd>TRN</kbd> <kbd>6DoF</kbd> <kbd>real</kbd> <kbd>UAV↔LoD</kbd> <kbd>RGB</kbd><br>
+  [\[ISPRS\]](https://doi.org/10.1016/j.isprsjprs.2025.12.013) · [\[arXiv\]](https://arxiv.org/abs/2505.07396) · [\[Project\]](https://tum2t.win) · [\[Dataset\]](https://zenodo.org/records/14548134)<br>
 
 ### Synthetic / rendered
 
@@ -361,6 +369,14 @@ For 6‑DoF datasets, a short GT source note is included in prose.
 - **Low‑Altitude UAV Visual‑Inertial** (IEEE Sensors J. 2024) — 28 UAV sequences with stereo cameras, IMU and laser rangefinder. GT: RTK.<br>
   <kbd>VO/SLAM</kbd> <kbd>6DoF-traj</kbd> <kbd>real</kbd> <kbd>RGB+IMU</kbd><br>
   [\[IEEE\]](https://doi.org/10.1109/jsen.2024.3488289) · [\[Project\]](https://github.com/boomzoeycy/A-Low-Altitude-UAV-Dataset-based-on-Visual-Inertial-Navigation) · [\[Dataset\]](https://pan.baidu.com/s/1mK5Ixudt45v80QBJZTVtGQ?pwd=penx)<br>
+
+- **BAMBI** (NeurIPS 2026) — 389 paired nadir UAV RGB and thermal videos (~45 h) over forests and forest edges in Austria, built for wildlife monitoring. Per‑frame position and attitude from the flight logs; pose accuracy not stated.<br>
+  <kbd>VO/SLAM</kbd> <kbd>6DoF-traj</kbd> <kbd>real</kbd> <kbd>RGB</kbd> <kbd>thermal</kbd><br>
+  [\[NeurIPS\]](https://neurips.cc/virtual/2026/poster/139191) · [\[Project\]](https://github.com/bambi-eco/Dataset) · [\[Dataset\]](https://doi.org/10.5281/zenodo.21874826)<br>
+
+- **UAVLight** (CVPR 2026) — 18 scenes flown along repeated geo‑referenced UAV paths at several times of day, with COLMAP‑style camera poses, point clouds and meshes. Built for illumination‑robust 3D reconstruction. CC BY‑NC‑SA.<br>
+  <kbd>VO/SLAM</kbd> <kbd>real</kbd> <kbd>RGB</kbd><br>
+  [\[arXiv\]](https://arxiv.org/abs/2511.21565) · [\[Dataset\]](https://huggingface.co/datasets/dukang92/UAVLight)<br>
 
 ### Synthetic / sim
 
