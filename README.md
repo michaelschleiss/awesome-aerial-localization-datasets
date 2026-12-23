@@ -130,6 +130,10 @@ For 6‑DoF datasets, a short GT source note is included in prose.
   <kbd>VPR</kbd> <kbd>TRN</kbd> <kbd>2-3DoF</kbd> <kbd>real</kbd> <kbd>UAV↔sat</kbd> <kbd>RGB</kbd><br>
   [\[arXiv\]](https://arxiv.org/abs/2611.29276) · [\[Project\]](https://github.com/ZhouWeikun/Continuloc) · [\[Dataset\]](https://huggingface.co/datasets/wk666/ContinuScenes)<br>
 
+- **Aalto SIVL** (RA‑L 2022) — aligned overhead images of the same areas across months and years, for training season‑invariant UAV‑to‑map matching. Not flight data: Google Earth images cannot be redistributed, so you re‑export them by hand from the provided placemarks.<br>
+  <kbd>VPR</kbd> <kbd>TRN</kbd> <kbd>2-3DoF</kbd> <kbd>real</kbd> <kbd>RGB</kbd><br>
+  [\[arXiv\]](https://arxiv.org/abs/2110.01967) · [\[IEEE\]](https://doi.org/10.1109/LRA.2022.3191038) · [\[Project\]](https://github.com/aalto-intelligent-robotics/sivl)<br>
+
 ### Synthetic / digital‑twin / game
 
 - **VDUAV** (Sensors 2024) — digital‑twin nadir UAV↔satellite retrieval from real 3D city models, 12k images.<br>
