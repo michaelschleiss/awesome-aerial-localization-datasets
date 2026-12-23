@@ -113,6 +113,14 @@ For 6‑DoF datasets, a short GT source note is included in prose.
   <kbd>VPR</kbd> <kbd>TRN</kbd> <kbd>2-3DoF</kbd> <kbd>real</kbd> <kbd>UAV↔sat</kbd> <kbd>RGB</kbd><br>
   [\[ISPRS\]](https://doi.org/10.1016/j.isprsjprs.2026.04.054) · [\[Project\]](https://github.com/VERYBC/UCVL) · [\[Dataset\]](https://huggingface.co/datasets/VERYBC/XIAN_Visloc)<br>
 
+- **Thermal‑Oblique / ScalLoc** (arXiv 2026) — oblique thermal UAV sequences (day/night, 150–250 m, 216 sequences, 28k frames) localized on 2D satellite maps; gated download.<br>
+  <kbd>VPR</kbd> <kbd>TRN</kbd> <kbd>2-3DoF</kbd> <kbd>real</kbd> <kbd>UAV↔sat</kbd> <kbd>thermal</kbd><br>
+  [\[arXiv\]](https://arxiv.org/abs/2610.14866) · [\[Project\]](https://github.com/FloralHercules/ScalLoc) · [\[Dataset\]](https://huggingface.co/datasets/FloralHercules/Thermal-Oblique)<br>
+
+- **IR‑VL328** (Chin. J. Aeronaut. 2026) — nighttime infrared UAV↔visible satellite retrieval over 328 scenes of one Nanjing campus.<br>
+  <kbd>VPR</kbd> <kbd>2-3DoF</kbd> <kbd>real</kbd> <kbd>UAV↔sat</kbd> <kbd>thermal</kbd><br>
+  [\[arXiv\]](https://arxiv.org/abs/2511.02489) · [\[DOI\]](https://doi.org/10.1016/j.cja.2026.104451) · [\[Project\]](https://github.com/liutao23/ODGNNLoc) · [\[Dataset\]](https://huggingface.co/datasets/happyPHD/IR-VL328)<br>
+
 ### Synthetic / digital‑twin / game
 
 - **VDUAV** (Sensors 2024) — digital‑twin nadir UAV↔satellite retrieval from real 3D city models, 12k images.<br>
@@ -288,6 +296,22 @@ For 6‑DoF datasets, a short GT source note is included in prose.
 - **FIReStereo** (RA‑L 2025) — stereo thermal drone flights in forests, including poor visibility, with LiDAR and IMU; built for depth perception, pose reference from SLAM (no RTK).<br>
   <kbd>VO/SLAM</kbd> <kbd>6DoF-traj</kbd> <kbd>real</kbd> <kbd>thermal</kbd><br>
   [\[arXiv\]](https://arxiv.org/abs/2409.07715) · [\[IEEE\]](https://doi.org/10.1109/LRA.2025.3536278) · [\[Project\]](https://firestereo.github.io) · [\[Dataset\]](https://github.com/firestereo/firestereo)<br>
+
+- **Caltech Aerial RGB‑Thermal** (ECCV 2024) — aerial (and some ground) RGB‑thermal sequences over natural terrain in the US with GPS and IMU; built mainly for segmentation.<br>
+  <kbd>VO/SLAM</kbd> <kbd>6DoF-traj</kbd> <kbd>real</kbd> <kbd>RGB+IMU</kbd> <kbd>thermal</kbd><br>
+  [\[arXiv\]](https://arxiv.org/abs/2403.08997) · [\[Project\]](https://github.com/aerorobotics/caltech-aerial-rgbt-dataset) · [\[Dataset\]](https://data.caltech.edu/records/cks6g-ps927)<br>
+
+- **Zurich Urban MAV** (IJRR 2017) — 2 km urban MAV flight at 5–15 m with RGB, GPS, IMU and Street View references for appearance‑based localization.<br>
+  <kbd>VPR</kbd> <kbd>VO/SLAM</kbd> <kbd>6DoF-traj</kbd> <kbd>real</kbd> <kbd>RGB+IMU</kbd><br>
+  [\[IJRR\]](https://doi.org/10.1177/0278364917702237) · [\[Dataset\]](https://rpg.ifi.uzh.ch/zurichmavdataset.html)<br>
+
+- **MVSEC** (RA‑L 2018) — stereo event cameras with frames, IMU and LiDAR; includes indoor hexacopter flights (other sequences are ground vehicles).<br>
+  <kbd>VO/SLAM</kbd> <kbd>6DoF-traj</kbd> <kbd>real</kbd> <kbd>RGB+LiDAR+IMU</kbd> <kbd>events</kbd><br>
+  [\[arXiv\]](https://arxiv.org/abs/1801.10202) · [\[Dataset\]](https://daniilidis-group.github.io/mvsec/download/)<br>
+
+- **MILUV** (IJRR 2026) — indoor flights of three quadrotors with stereo (D435i) and downward cameras, two IMUs, laser height and UWB ranging; some runs without AprilTags. GT: motion capture.<br>
+  <kbd>VO/SLAM</kbd> <kbd>6DoF-traj</kbd> <kbd>real</kbd> <kbd>RGB+IMU</kbd><br>
+  [\[IJRR\]](https://doi.org/10.1177/02783649251405898) · [\[arXiv\]](https://arxiv.org/abs/2504.14376) · [\[Project\]](https://decargroup.github.io/miluv/) · [\[Dataset\]](https://doi.org/10.25452/figshare.plus.28386041.v1)<br>
 
 ### Synthetic / sim
 
