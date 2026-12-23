@@ -71,17 +71,17 @@ For 6‑DoF datasets, a short GT source note is included in prose.
 
 - **SatLoc** (Remote Sens. 2025) — SatLoc dataset for UAV↔satellite localization in GNSS‑denied environments (plus SatLoc‑Fusion baseline).<br>
   <kbd>VPR</kbd> <kbd>TRN</kbd> <kbd>2-3DoF</kbd> <kbd>real</kbd> <kbd>UAV↔sat</kbd> <kbd>RGB</kbd><br>
-  [\[PDF\]](../related_datasets/remotesensing-17-03048.pdf)<br>
+  [\[MDPI\]](https://www.mdpi.com/2072-4292/17/17/3048)<br>
 
 - **UAV‑VisLoc** (arXiv 2024; v3 2026) — sequential UAV↔satellite localization: 15k images in 30 flights (21 real over China, 9 cropped from OpenAerialMap orthoimages on six continents), 118k+ satellite tiles, RGB + infrared.<br>
   <kbd>VPR</kbd> <kbd>2-3DoF</kbd> <kbd>hybrid</kbd> <kbd>UAV↔sat</kbd> <kbd>RGB</kbd> <kbd>thermal</kbd><br>
   [\[arXiv\]](https://arxiv.org/abs/2405.11936) · [\[Project\]](https://github.com/IntelliSensing/UAV-VisLoc) · [\[Dataset\]](https://zenodo.org/records/24442075)<br>
 
-- **AnyVisLoc** (arXiv 2025) — low‑altitude multi‑view UAV queries with satellite + local 2.5D references; 18k images.<br>
+- **AnyVisLoc** (CVPR 2026 Findings) — low‑altitude multi‑view UAV queries with satellite + local 2.5D references; 20k images.<br>
   <kbd>VPR</kbd> <kbd>TRN</kbd> <kbd>2-3DoF</kbd> <kbd>real</kbd> <kbd>UAV↔sat</kbd> <kbd>RGB</kbd><br>
   [\[arXiv\]](https://arxiv.org/abs/2503.10692) · [\[Project\]](https://github.com/UAV-AVL/Benchmark)<br>
 
-- **AstroLoc** (arXiv 2025) — APL training corpus (300k footprint‑labeled astronaut photos) and extended eval sets.<br>
+- **AstroLoc** (ICCV 2025) — APL training corpus (300k footprint‑labeled astronaut photos) and extended eval sets.<br>
   <kbd>VPR</kbd> <kbd>2-3DoF</kbd> <kbd>real</kbd> <kbd>space↔sat</kbd> <kbd>RGB</kbd><br>
   [\[arXiv\]](https://arxiv.org/abs/2502.07003) · [\[Project\]](https://astro-loc.github.io/)<br>
 
@@ -89,7 +89,7 @@ For 6‑DoF datasets, a short GT source note is included in prose.
   <kbd>VPR</kbd> <kbd>2-3DoF</kbd> <kbd>real</kbd> <kbd>UAV↔sat</kbd> <kbd>RGB</kbd><br>
   [\[arXiv\]](https://arxiv.org/abs/2507.15089) · [\[Project\]](https://github.com/ipapap/Visual-Place-Recognition-for-Large-Scale-UAV-Applications)<br>
 
-- **CAEVL** (arXiv 2025) — high‑altitude UAV↔satellite retrieval with non‑nadir views and artifacts.<br>
+- **CAEVL** (WACV 2026) — high‑altitude UAV↔satellite retrieval with non‑nadir views and artifacts.<br>
   <kbd>VPR</kbd> <kbd>2-3DoF</kbd> <kbd>real</kbd> <kbd>UAV↔sat</kbd> <kbd>RGB</kbd><br>
   [\[arXiv\]](https://arxiv.org/abs/2512.02737) · [\[Project\]](https://tristan-amadei.github.io/caevl) · [\[Dataset\]](https://zenodo.org/records/19223815) (password by email)<br>
 
@@ -108,6 +108,10 @@ For 6‑DoF datasets, a short GT source note is included in prose.
 - **MAFS / SWA‑PF** (arXiv 2025) — multi‑altitude (100–500 m) UAV flight segments with GPS and semantic satellite maps; only 3 of 15 sites released so far (4 GB, password 8888).<br>
   <kbd>TRN</kbd> <kbd>2-3DoF</kbd> <kbd>real</kbd> <kbd>UAV↔sat</kbd> <kbd>RGB</kbd><br>
   [\[arXiv\]](https://arxiv.org/abs/2509.13795) · [\[Project\]](https://github.com/YuanJiayuuu/SWA-PF) · [\[Dataset\]](https://pan.baidu.com/s/1mAgo7E3PUKMRWt2XhnNSNQ?pwd=8888)<br>
+
+- **XIAN‑Visloc** (ISPRS J. 2026) — 21 DJI flights (81 km, 9.9k images) over Xi'an and Weinan matched to Google satellite maps; two Weinan flights held out for testing. GT: GPS.<br>
+  <kbd>VPR</kbd> <kbd>TRN</kbd> <kbd>2-3DoF</kbd> <kbd>real</kbd> <kbd>UAV↔sat</kbd> <kbd>RGB</kbd><br>
+  [\[ISPRS\]](https://doi.org/10.1016/j.isprsjprs.2026.04.054) · [\[Project\]](https://github.com/VERYBC/UCVL) · [\[Dataset\]](https://huggingface.co/datasets/VERYBC/XIAN_Visloc)<br>
 
 ### Synthetic / digital‑twin / game
 
@@ -165,6 +169,14 @@ For 6‑DoF datasets, a short GT source note is included in prose.
   <kbd>TRN</kbd> <kbd>VPR</kbd> <kbd>6DoF</kbd> <kbd>hybrid</kbd> <kbd>UAV↔ortho+DSM</kbd> <kbd>RGB</kbd><br>
   [\[arXiv\]](https://arxiv.org/abs/2604.26567) · [\[Project\]](https://nudt-sawlab.github.io/AirZoo/) · [\[Dataset\]](https://huggingface.co/datasets/choyaa/AirZoo-Data) · [\[AirZoo‑Real\]](https://huggingface.co/datasets/RingoWRW97/AirZoo-Real)<br>
 
+- **AerialMegaDepth** (CVPR 2025) — pseudo‑synthetic aerial renders (Google Earth) co‑registered with real MegaDepth ground photos over 137 scenes (~132k images) for aerial‑ground pose and reconstruction. GT: render poses + registration.<br>
+  <kbd>TRN</kbd> <kbd>6DoF</kbd> <kbd>hybrid</kbd> <kbd>RGB</kbd><br>
+  [\[arXiv\]](https://arxiv.org/abs/2504.13157) · [\[Project\]](https://aerial-megadepth.github.io/) · [\[Dataset\]](https://huggingface.co/datasets/kvuong2711/aerialmegadepth)<br>
+
+- **SemCityLockeD / SemCityLoc** (ECCV 2026) — low‑altitude urban‑canyon UAV imagery (oblique + nadir) localized against LoD1–LoD3 semantic city models (TUM campus). GT: RTK/GCP‑supported poses.<br>
+  <kbd>TRN</kbd> <kbd>6DoF</kbd> <kbd>real</kbd> <kbd>UAV↔LoD</kbd> <kbd>RGB</kbd><br>
+  [\[arXiv\]](https://arxiv.org/abs/2606.27444) · [\[Project\]](https://albertchen98.github.io/SemCityLoc/) · [\[Dataset\]](https://huggingface.co/datasets/DevinEaston/SemCityLockeD)<br>
+
 ### Synthetic / rendered
 
 - **MatrixCity** (ICCV 2023) — large‑scale synthetic city (28 km², UE5) with 67k aerial + 452k street images; exact poses, depth, normals. Designed for neural rendering but aerial subset useful for localization training.<br>
@@ -187,7 +199,7 @@ For 6‑DoF datasets, a short GT source note is included in prose.
   <kbd>TRN</kbd> <kbd>6DoF</kbd> <kbd>synth</kbd> <kbd>UAV↔mesh</kbd> <kbd>RGB</kbd><br>
   [\[arXiv\]](https://arxiv.org/abs/2603.20778) · [\[Project\]](https://nudt-sawlab.github.io/PiLoT/) · [\[Code\]](https://github.com/nudt-sawlab/PiLoT) · [\[Dataset\]](https://huggingface.co/datasets/choyaa/PiLoT-data)<br>
 
-- **Sky2Ground** (arXiv 2026) — 51 sites with co‑registered satellite, aerial (200–800 m) and ground renders with depth and poses, plus real web images.<br>
+- **Sky2Ground** (CVPR 2026) — 51 sites with co‑registered satellite, aerial (200–800 m) and ground renders with depth and poses, plus real web images.<br>
   <kbd>TRN</kbd> <kbd>6DoF</kbd> <kbd>hybrid</kbd> <kbd>UAV↔sat</kbd> <kbd>RGB</kbd><br>
   [\[arXiv\]](https://arxiv.org/abs/2603.13740) · [\[Project\]](https://sky2ground2026.github.io/sky2ground/) · [\[Dataset\]](https://huggingface.co/datasets/letsGoBlind/Sky2Ground)<br>
 
@@ -303,7 +315,7 @@ For 6‑DoF datasets, a short GT source note is included in prose.
 
 ## Benchmarks / Surveys
 
-- **AnyVisLoc Benchmark** (arXiv 2025) — unified AVL benchmark on AnyVisLoc + prior datasets; introduces PDM@K.<br>
+- **AnyVisLoc Benchmark** (CVPR 2026 Findings) — unified AVL benchmark on AnyVisLoc + prior datasets; introduces PDM@K.<br>
   [\[arXiv\]](https://arxiv.org/abs/2503.10692) · [\[Project\]](https://github.com/UAV-AVL/Benchmark)<br>
 - **UAVPairs** (arXiv 2025) — match pair retrieval benchmark for large‑scale UAV images; 21.6k images, 30 scenes, SfM‑derived geometric similarity.<br>
   <kbd>VPR</kbd> <kbd>2-3DoF</kbd> <kbd>real</kbd> <kbd>RGB</kbd><br>
@@ -336,7 +348,7 @@ For 6‑DoF datasets, a short GT source note is included in prose.
 
 - **Martian‑Mars / MARTIAN** (arXiv 2025) — synthetic Mars rotorcraft TRN dataset rendered from HiRISE maps under diverse illumination.<br>
   <kbd>TRN</kbd> <kbd>6DoF</kbd> <kbd>synth</kbd> <kbd>UAV↔sat</kbd> <kbd>RGB</kbd><br>
-  [\[arXiv\]](https://arxiv.org/abs/2502.09795) · [\[Project\]](https://github.com/nasa-jpl/martian) · [\[Code\]](https://github.com/nasa-jpl/mbl_mars)<br>
+  [\[arXiv\]](https://arxiv.org/abs/2502.09795) · [\[Project\]](https://github.com/nasa-jpl/martian) · [\[Code\]](https://github.com/nasa-jpl/mbl_mars) · [\[Dataset\]](https://doi.org/10.48577/jpl.7JFBOE)<br>
 
 - **WHU‑PA3D** (ISPRS 2025) — real planetary‑analog field dataset (Qaidam Basin) with handheld LiDAR + UAV imagery.<br>
   <kbd>VO/SLAM</kbd> <kbd>6DoF-traj</kbd> <kbd>real</kbd> <kbd>RGB+LiDAR+IMU</kbd><br>
