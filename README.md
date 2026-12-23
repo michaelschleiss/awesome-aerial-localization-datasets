@@ -78,7 +78,7 @@ For 6‑DoF datasets, a short GT source note is included in prose.
   <kbd>VPR</kbd> <kbd>2-3DoF</kbd> <kbd>hybrid</kbd> <kbd>UAV↔sat</kbd> <kbd>RGB</kbd> <kbd>thermal</kbd><br>
   [\[arXiv\]](https://arxiv.org/abs/2405.11936) · [\[Project\]](https://github.com/IntelliSensing/UAV-VisLoc) · [\[Dataset\]](https://zenodo.org/records/24442075)<br>
 
-- **AnyVisLoc** (CVPR Findings 2026) — low‑altitude multi‑view UAV queries with satellite + local 2.5D references; 20k images.<br>
+- **AnyVisLoc** (CVPR Findings 2026) — low‑altitude multi‑view UAV queries with satellite + local 2.5D references; 20k images. Its benchmark also covers prior datasets and introduces the PDM@K metric.<br>
   <kbd>VPR</kbd> <kbd>TRN</kbd> <kbd>2-3DoF</kbd> <kbd>real</kbd> <kbd>UAV↔sat</kbd> <kbd>RGB</kbd><br>
   [\[arXiv\]](https://arxiv.org/abs/2503.10692) · [\[Project\]](https://github.com/UAV-AVL/Benchmark)<br>
 
@@ -430,8 +430,6 @@ Listed for the sensor; some are not flight data.
 
 ## Benchmarks / Surveys
 
-- **AnyVisLoc Benchmark** (CVPR Findings 2026) — unified AVL benchmark on AnyVisLoc + prior datasets; introduces PDM@K.<br>
-  [\[arXiv\]](https://arxiv.org/abs/2503.10692) · [\[Project\]](https://github.com/UAV-AVL/Benchmark)<br>
 - **UAVPairs** (ISPRS J. 2025) — match pair retrieval benchmark for large‑scale UAV images; 21.6k images, 30 scenes, SfM‑derived geometric similarity.<br>
   <kbd>VPR</kbd> <kbd>real</kbd> <kbd>RGB</kbd><br>
   [\[arXiv\]](https://arxiv.org/abs/2505.22098) · [\[ISPRS\]](https://doi.org/10.1016/j.isprsjprs.2025.09.008) · [\[Project\]](https://github.com/json87/UAVPairs) · [\[Dataset\]](https://data.mendeley.com/datasets/2x67rch5ys/2)<br>
