@@ -66,19 +66,19 @@ For 6‑DoF datasets, a short GT source note is included in prose.
   <kbd>VPR</kbd> <kbd>2-3DoF</kbd> <kbd>real</kbd> <kbd>space↔sat</kbd> <kbd>RGB</kbd><br>
   [\[arXiv\]](https://arxiv.org/abs/2403.06758) · [\[CVF\]](https://openaccess.thecvf.com/content/CVPR2024/html/Berton_EarthLoc_Astronaut_Photography_Localization_by_Indexing_Earth_from_Space_CVPR_2024_paper.html) · [\[Project\]](https://github.com/gmberton/EarthLoc)<br>
 
-- **IML‑Net / ZHcity750** (Remote Sens. 2024) — multi‑domain drone↔satellite retrieval (Harbin + Zurich) with multi‑temporal satellite views.<br>
+- **IML‑Net / ZHcity750** (Remote Sensing 2024) — multi‑domain drone↔satellite retrieval (Harbin + Zurich) with multi‑temporal satellite views.<br>
   <kbd>VPR</kbd> <kbd>2-3DoF</kbd> <kbd>real</kbd> <kbd>UAV↔sat</kbd> <kbd>RGB</kbd><br>
   [\[MDPI\]](https://www.mdpi.com/2072-4292/16/7/1249)<br>
 
-- **SatLoc** (Remote Sens. 2025) — SatLoc dataset for UAV↔satellite localization in GNSS‑denied environments (plus SatLoc‑Fusion baseline).<br>
+- **SatLoc** (Remote Sensing 2025) — SatLoc dataset for UAV↔satellite localization in GNSS‑denied environments (plus SatLoc‑Fusion baseline).<br>
   <kbd>VPR</kbd> <kbd>TRN</kbd> <kbd>2-3DoF</kbd> <kbd>real</kbd> <kbd>UAV↔sat</kbd> <kbd>RGB</kbd><br>
   [\[MDPI\]](https://www.mdpi.com/2072-4292/17/17/3048)<br>
 
-- **UAV‑VisLoc** (arXiv 2024; v3 2026) — sequential UAV↔satellite localization: 15k images in 30 flights (21 real over China, 9 cropped from OpenAerialMap orthoimages on six continents), 118k+ satellite tiles, RGB + infrared.<br>
+- **UAV‑VisLoc** (arXiv 2024) — sequential UAV↔satellite localization: 15k images in 30 flights (21 real over China, 9 cropped from OpenAerialMap orthoimages on six continents), 118k+ satellite tiles, RGB + infrared.<br>
   <kbd>VPR</kbd> <kbd>2-3DoF</kbd> <kbd>hybrid</kbd> <kbd>UAV↔sat</kbd> <kbd>RGB</kbd> <kbd>thermal</kbd><br>
   [\[arXiv\]](https://arxiv.org/abs/2405.11936) · [\[Project\]](https://github.com/IntelliSensing/UAV-VisLoc) · [\[Dataset\]](https://zenodo.org/records/24442075)<br>
 
-- **AnyVisLoc** (CVPR 2026 Findings) — low‑altitude multi‑view UAV queries with satellite + local 2.5D references; 20k images.<br>
+- **AnyVisLoc** (CVPR Findings 2026) — low‑altitude multi‑view UAV queries with satellite + local 2.5D references; 20k images.<br>
   <kbd>VPR</kbd> <kbd>TRN</kbd> <kbd>2-3DoF</kbd> <kbd>real</kbd> <kbd>UAV↔sat</kbd> <kbd>RGB</kbd><br>
   [\[arXiv\]](https://arxiv.org/abs/2503.10692) · [\[Project\]](https://github.com/UAV-AVL/Benchmark)<br>
 
@@ -378,7 +378,7 @@ For 6‑DoF datasets, a short GT source note is included in prose.
   <kbd>VO/SLAM</kbd> <kbd>6DoF-traj</kbd> <kbd>real</kbd> <kbd>RGB</kbd><br>
   [\[arXiv\]](https://arxiv.org/abs/2505.15725) · [\[Project\]](https://prince687028.github.io/UAV-Flow/) · [\[Dataset\]](https://huggingface.co/datasets/wangxiangyu0814/UAV-Flow)<br>
 
-- **METU‑VisTIR** (CVPR Workshops 2024) — UAV visible and thermal images (DJI Mavic 3T), 6 scenes under cloudy and sunny conditions, 2,948 images. Built for cross‑modal matching. GT: camera poses from SfM, not georeferenced. CC BY‑NC‑SA.<br>
+- **METU‑VisTIR** (CVPRW 2024) — UAV visible and thermal images (DJI Mavic 3T), 6 scenes under cloudy and sunny conditions, 2,948 images. Built for cross‑modal matching. GT: camera poses from SfM, not georeferenced. CC BY‑NC‑SA.<br>
   <kbd>VO/SLAM</kbd> <kbd>6DoF</kbd> <kbd>real</kbd> <kbd>RGB</kbd> <kbd>thermal</kbd><br>
   [\[arXiv\]](https://arxiv.org/abs/2404.09692) · [\[Project\]](https://github.com/OnderT/XoFTR) · [\[Dataset\]](https://drive.google.com/file/d/1Sj_vxj-GXvDQIMSg-ZUJR0vHBLIeDrLg/view)<br>
 
@@ -430,7 +430,7 @@ Listed for the sensor; some are not flight data.
 
 ## Benchmarks / Surveys
 
-- **AnyVisLoc Benchmark** (CVPR 2026 Findings) — unified AVL benchmark on AnyVisLoc + prior datasets; introduces PDM@K.<br>
+- **AnyVisLoc Benchmark** (CVPR Findings 2026) — unified AVL benchmark on AnyVisLoc + prior datasets; introduces PDM@K.<br>
   [\[arXiv\]](https://arxiv.org/abs/2503.10692) · [\[Project\]](https://github.com/UAV-AVL/Benchmark)<br>
 - **UAVPairs** (ISPRS J. 2025) — match pair retrieval benchmark for large‑scale UAV images; 21.6k images, 30 scenes, SfM‑derived geometric similarity.<br>
   <kbd>VPR</kbd> <kbd>real</kbd> <kbd>RGB</kbd><br>
@@ -461,7 +461,7 @@ Listed for the sensor; some are not flight data.
   <kbd>TRN</kbd> <kbd>6DoF</kbd> <kbd>synth</kbd> <kbd>UAV↔sat</kbd> <kbd>RGB</kbd><br>
   [\[arXiv\]](https://arxiv.org/abs/2502.09795) · [\[Project\]](https://github.com/nasa-jpl/martian) · [\[Code\]](https://github.com/nasa-jpl/mbl_mars) · [\[Dataset\]](https://doi.org/10.48577/jpl.7JFBOE)<br>
 
-- **WHU‑PA3D** (ISPRS 2025) — planetary‑analog field dataset (Qaidam Basin): 8 ground‑rover sequences (LiDAR, camera, IMU) and 22 UAV sequences with 6,334 RGB–thermal pairs. GT: PPK 6‑DoF trajectories for the rover; GNSS only for the UAV. Access by request form.<br>
+- **WHU‑PA3D** (ISPRS Archives 2025) — planetary‑analog field dataset (Qaidam Basin): 8 ground‑rover sequences (LiDAR, camera, IMU) and 22 UAV sequences with 6,334 RGB–thermal pairs. GT: PPK 6‑DoF trajectories for the rover; GNSS only for the UAV. Access by request form.<br>
   <kbd>VO/SLAM</kbd> <kbd>6DoF-traj</kbd> <kbd>real</kbd> <kbd>RGB+LiDAR+IMU</kbd> <kbd>thermal</kbd><br>
   [\[ISPRS\]](https://doi.org/10.5194/isprs-archives-XLVIII-G-2025-725-2025) · [\[Project\]](https://github.com/DCSI2022/WHU-PA3D)<br>
 
@@ -486,7 +486,7 @@ Not aerial localization in the sense used above, listed for reference.
 - **CS‑Wild‑Places / HOTFormerLoc** (CVPR 2025) — lidar place recognition with ground queries against aerial lidar maps in four dense forests. Relevant only for dense‑forest VPR.<br>
   [\[arXiv\]](https://arxiv.org/abs/2503.08140) · [\[Project\]](https://csiro-robotics.github.io/HOTFormerLoc/) · [\[Dataset\]](https://data.csiro.au/collection/csiro:64896)<br>
 
-- **LunarLoc** (RSS Workshop 2025) — 17 simulated lunar rover traverses (stereo, IMU, ground‑truth 6‑DoF) for object‑centred global localization, matching boulder segments against a map from an earlier session. Ground rover, not aerial.<br>
+- **LunarLoc** (RSSW 2025) — 17 simulated lunar rover traverses (stereo, IMU, ground‑truth 6‑DoF) for object‑centred global localization, matching boulder segments against a map from an earlier session. Ground rover, not aerial.<br>
   [\[arXiv\]](https://arxiv.org/abs/2506.16940) · [\[Project\]](https://github.com/mit-acl/lunarloc-data) · [\[Dataset\]](https://github.com/Robaire/LunarLoc/releases)<br>
 
 - **SubT‑MRS** (CVPR 2024) — multi‑robot SLAM in smoke, dust, snow and darkness with LiDAR, fisheye, thermal and IMU; the drone sequences in its benchmark tables are simulated, the real ones are mostly ground platforms.<br>
