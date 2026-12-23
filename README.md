@@ -290,10 +290,6 @@ For 6‑DoF datasets, a short GT source note is included in prose.
   <kbd>VO/SLAM</kbd> <kbd>2-3DoF</kbd> <kbd>real</kbd> <kbd>RGB+IMU</kbd><br>
   [\[arXiv\]](https://arxiv.org/abs/2604.00852) · [\[Project\]](https://github.com/YYWumm/PanoAir) · [\[Dataset\]](https://drive.google.com/drive/folders/1bpEvIG8duxgAJkuRhN4_eMlmg634q-1l)<br>
 
-- **SMARTNav** (ISPRS Annals 2025) — stereo visual‑inertial sequences from aerial and ground robots (indoor, greenhouse, outdoor) with RTK or motion‑capture GT.<br>
-  <kbd>VO/SLAM</kbd> <kbd>6DoF-traj</kbd> <kbd>real</kbd> <kbd>RGB+IMU</kbd><br>
-  [\[ISPRS\]](https://isprs-annals.copernicus.org/articles/X-2-W2-2025/149/2025/) · [\[Dataset\]](https://saxionmechatronics.github.io/smartnav-dataset/)<br>
-
 - **ForVis** (arXiv 2026) — stereo‑inertial quadrotor flights over meadow, above and under forest canopy (12 sequences); RTK GT for the 6 open and above‑canopy flights, loop closure only under canopy.<br>
   <kbd>VO/SLAM</kbd> <kbd>2-3DoF</kbd> <kbd>real</kbd> <kbd>RGB+IMU</kbd><br>
   [\[arXiv\]](https://arxiv.org/abs/2609.35482) · [\[Dataset\]](https://drive.google.com/drive/folders/1T3nJRqQwyy-msXUD_-oBVeV6XnQXUZ76)<br>
@@ -373,10 +369,6 @@ For 6‑DoF datasets, a short GT source note is included in prose.
 - **AerialMetric** (ECCV 2026) — over 65k UAV image–depth pairs from real oblique and nadir captures plus a synthetic split, built for metric depth. Camera poses from photogrammetric reconstruction are provided for 42 oblique scenes.<br>
   <kbd>VO/SLAM</kbd> <kbd>hybrid</kbd> <kbd>RGB</kbd><br>
   [\[arXiv\]](https://arxiv.org/abs/2606.29716) · [\[Project\]](https://kuieless.github.io/AerialMetric-ECCV2026-page/) · [\[Dataset\]](https://huggingface.co/datasets/Kuiee/AerialMetric-ECCV2026)<br>
-
-- **UAV‑Flow** (NeurIPS 2025) — 30,692 short real drone trajectories with language instructions (DJI Mavic 3T, RTK), 256×256 frames. Built for imitation learning. GT: position and attitude per frame.<br>
-  <kbd>VO/SLAM</kbd> <kbd>6DoF-traj</kbd> <kbd>real</kbd> <kbd>RGB</kbd><br>
-  [\[arXiv\]](https://arxiv.org/abs/2505.15725) · [\[Project\]](https://prince687028.github.io/UAV-Flow/) · [\[Dataset\]](https://huggingface.co/datasets/wangxiangyu0814/UAV-Flow)<br>
 
 - **METU‑VisTIR** (CVPRW 2024) — UAV visible and thermal images (DJI Mavic 3T), 6 scenes under cloudy and sunny conditions, 2,948 images. Built for cross‑modal matching. GT: camera poses from SfM, not georeferenced. CC BY‑NC‑SA.<br>
   <kbd>VO/SLAM</kbd> <kbd>6DoF</kbd> <kbd>real</kbd> <kbd>RGB</kbd> <kbd>thermal</kbd><br>
