@@ -374,6 +374,14 @@ For 6‑DoF datasets, a short GT source note is included in prose.
   <kbd>VO/SLAM</kbd> <kbd>hybrid</kbd> <kbd>RGB</kbd><br>
   [\[arXiv\]](https://arxiv.org/abs/2606.29716) · [\[Project\]](https://kuieless.github.io/AerialMetric-ECCV2026-page/) · [\[Dataset\]](https://huggingface.co/datasets/Kuiee/AerialMetric-ECCV2026)<br>
 
+- **UAV‑Flow** (NeurIPS 2025) — 30,692 short real drone trajectories with language instructions (DJI Mavic 3T, RTK), 256×256 frames. Built for imitation learning. GT: position and attitude per frame.<br>
+  <kbd>VO/SLAM</kbd> <kbd>6DoF-traj</kbd> <kbd>real</kbd> <kbd>RGB</kbd><br>
+  [\[arXiv\]](https://arxiv.org/abs/2505.15725) · [\[Project\]](https://prince687028.github.io/UAV-Flow/) · [\[Dataset\]](https://huggingface.co/datasets/wangxiangyu0814/UAV-Flow)<br>
+
+- **METU‑VisTIR** (CVPR Workshops 2024) — UAV visible and thermal images (DJI Mavic 3T), 6 scenes under cloudy and sunny conditions, 2,948 images. Built for cross‑modal matching. GT: camera poses from SfM, not georeferenced. CC BY‑NC‑SA.<br>
+  <kbd>VO/SLAM</kbd> <kbd>6DoF</kbd> <kbd>real</kbd> <kbd>RGB</kbd> <kbd>thermal</kbd><br>
+  [\[arXiv\]](https://arxiv.org/abs/2404.09692) · [\[Project\]](https://github.com/OnderT/XoFTR) · [\[Dataset\]](https://drive.google.com/file/d/1Sj_vxj-GXvDQIMSg-ZUJR0vHBLIeDrLg/view)<br>
+
 ### Synthetic / sim
 
 - **Mid‑Air** (CVPRW 2019) — synthetic low‑altitude drone VO/SLAM sequences with dense GT.<br>
