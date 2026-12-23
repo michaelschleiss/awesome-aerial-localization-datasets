@@ -286,10 +286,6 @@ For 6‑DoF datasets, a short GT source note is included in prose.
   <kbd>VO/SLAM</kbd> <kbd>6DoF-traj</kbd> <kbd>real</kbd> <kbd>RGB+LiDAR+IMU</kbd> <kbd>events</kbd><br>
   [\[CVF\]](https://openaccess.thecvf.com/content/CVPR2023W/EventVision/html/Chaney_M3ED_Multi-Robot_Multi-Sensor_Multi-Environment_Event_Dataset_CVPRW_2023_paper.html) · [\[Project\]](https://m3ed.io/) · [\[Dataset\]](https://m3ed.io/download/) · [\[SLAM Challenge\]](https://m3ed.io/slam_challenge/)<br>
 
-- **M3DSS** (ICRA 2025) — multi‑platform SLAM set; only the quadrotor sequences are aerial: short indoor flights (loop and figure‑eight, lit and dark) with stereo events, stereo infrared, LiDAR and IMU. GT: motion capture.<br>
-  <kbd>VO/SLAM</kbd> <kbd>6DoF-traj</kbd> <kbd>real</kbd> <kbd>RGB+LiDAR+IMU</kbd> <kbd>events</kbd><br>
-  [\[IEEE\]](https://doi.org/10.1109/icra55743.2025.11128631) · [\[Project\]](https://neufs-ma.github.io/M3DSS/) · [\[Dataset\]](https://neufs-ma.github.io/M3DSS/html/Download/UAV.html)<br>
-
 - **MultiFly** (arXiv 2026) — low‑altitude (30/50 m) UAV flights over four suburban scenes with RGB, thermal, LiDAR, radar, RTK/INS poses and semantic labels; 17k synchronized samples.<br>
   <kbd>VO/SLAM</kbd> <kbd>6DoF-traj</kbd> <kbd>real</kbd> <kbd>RGB+LiDAR+IMU</kbd> <kbd>thermal</kbd><br>
   [\[arXiv\]](https://arxiv.org/abs/2610.10359) · [\[Project\]](https://markus-42.github.io/multifly/) · [\[Dataset\]](https://huggingface.co/datasets/Fraunhofer-IVI-Ingolstadt/MultiFly)<br>
@@ -377,6 +373,10 @@ For 6‑DoF datasets, a short GT source note is included in prose.
 - **UAVLight** (CVPR 2026) — 18 scenes flown along repeated geo‑referenced UAV paths at several times of day, with COLMAP‑style camera poses, point clouds and meshes. Built for illumination‑robust 3D reconstruction. CC BY‑NC‑SA.<br>
   <kbd>VO/SLAM</kbd> <kbd>real</kbd> <kbd>RGB</kbd><br>
   [\[arXiv\]](https://arxiv.org/abs/2511.21565) · [\[Dataset\]](https://huggingface.co/datasets/dukang92/UAVLight)<br>
+
+- **AerialMetric** (ECCV 2026) — over 65k UAV image–depth pairs from real oblique and nadir captures plus a synthetic split, built for metric depth. Camera poses from photogrammetric reconstruction are provided for 42 oblique scenes.<br>
+  <kbd>VO/SLAM</kbd> <kbd>hybrid</kbd> <kbd>RGB</kbd><br>
+  [\[arXiv\]](https://arxiv.org/abs/2606.29716) · [\[Project\]](https://kuieless.github.io/AerialMetric-ECCV2026-page/) · [\[Dataset\]](https://huggingface.co/datasets/Kuiee/AerialMetric-ECCV2026)<br>
 
 ### Synthetic / sim
 
