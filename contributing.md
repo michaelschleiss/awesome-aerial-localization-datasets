@@ -28,7 +28,7 @@ Use tags from the legend:
 | Task | `VPR`, `TRN`, `VO/SLAM` |
 | DoF | `2-3DoF`, `6DoF`, `6DoF-traj` |
 | Realism | `real`, `synth`, `hybrid` |
-| Query↔Ref | `UAV↔sat`, `UAV↔ortho+DSM`, `UAV↔LoD`, `aircraft↔ortho+DSM`, `space↔sat` |
+| Query↔Ref | `UAV↔sat`, `UAV↔ortho+DSM`, `UAV↔LoD`, `aircraft↔ortho+DSM`, `space↔sat`, `UAV↔map` |
 | Modality | `RGB`, `RGB+IMU`, `RGB+LiDAR`, `RGB+LiDAR+IMU`, `thermal`, `events` |
 
 ### Links

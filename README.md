@@ -9,16 +9,19 @@ For 6‑DoF datasets, a short GT source note is included in prose.
 - [Legend](#legend)
 - [Retrieval / VPR (2-3 DoF)](#retrieval--vpr-2-3-dof)
 - [Visual Localization / TRN (6 DoF)](#visual-localization--trn-6-dof)
+- [Vector-map Localization (UAV↔map)](#vector-map-localization-uavmap)
 - [VO / SLAM](#vo--slam)
+- [FPV Drone Racing](#fpv-drone-racing)
 - [Benchmarks / Surveys](#benchmarks--surveys)
 - [Planetary / Analog](#planetary--analog)
+- [Related (out of scope)](#related-out-of-scope)
 
 ## Legend
 
 - **Task:** <kbd>VPR</kbd> <kbd>TRN</kbd> <kbd>VO/SLAM</kbd>
 - **DoF:** <kbd>2-3DoF</kbd> <kbd>6DoF</kbd> <kbd>6DoF-traj</kbd>
 - **Realism:** <kbd>real</kbd> <kbd>synth</kbd> <kbd>hybrid</kbd>
-- **Query↔Ref:** <kbd>UAV↔sat</kbd> <kbd>UAV↔ortho+DSM</kbd> <kbd>UAV↔LoD</kbd> <kbd>aircraft↔ortho+DSM</kbd> <kbd>space↔sat</kbd>
+- **Query↔Ref:** <kbd>UAV↔sat</kbd> <kbd>UAV↔ortho+DSM</kbd> <kbd>UAV↔LoD</kbd> <kbd>aircraft↔ortho+DSM</kbd> <kbd>space↔sat</kbd> <kbd>UAV↔map</kbd>
 - **Modalities:** <kbd>RGB</kbd> <kbd>RGB+IMU</kbd> <kbd>RGB+LiDAR</kbd> <kbd>RGB+LiDAR+IMU</kbd> <kbd>thermal</kbd> <kbd>events</kbd>
 ---
 
@@ -70,9 +73,9 @@ For 6‑DoF datasets, a short GT source note is included in prose.
   <kbd>VPR</kbd> <kbd>TRN</kbd> <kbd>2-3DoF</kbd> <kbd>real</kbd> <kbd>UAV↔sat</kbd> <kbd>RGB</kbd><br>
   [\[PDF\]](../related_datasets/remotesensing-17-03048.pdf)<br>
 
-- **UAV‑VisLoc** (arXiv 2024) — real UAV↔satellite retrieval over 11 sites in China, 6.7k images.<br>
-  <kbd>VPR</kbd> <kbd>2-3DoF</kbd> <kbd>real</kbd> <kbd>UAV↔sat</kbd> <kbd>RGB</kbd><br>
-  [\[arXiv\]](https://arxiv.org/abs/2405.11936) · [\[Project\]](https://github.com/IntelliSensing/UAV-VisLoc)<br>
+- **UAV‑VisLoc** (arXiv 2024; v3 2026) — sequential UAV↔satellite localization: 15k images in 30 flights (21 real over China, 9 cropped from OpenAerialMap orthoimages on six continents), 118k+ satellite tiles, RGB + infrared.<br>
+  <kbd>VPR</kbd> <kbd>2-3DoF</kbd> <kbd>hybrid</kbd> <kbd>UAV↔sat</kbd> <kbd>RGB</kbd> <kbd>thermal</kbd><br>
+  [\[arXiv\]](https://arxiv.org/abs/2405.11936) · [\[Project\]](https://github.com/IntelliSensing/UAV-VisLoc) · [\[Dataset\]](https://zenodo.org/records/24442075)<br>
 
 - **AnyVisLoc** (arXiv 2025) — low‑altitude multi‑view UAV queries with satellite + local 2.5D references; 18k images.<br>
   <kbd>VPR</kbd> <kbd>TRN</kbd> <kbd>2-3DoF</kbd> <kbd>real</kbd> <kbd>UAV↔sat</kbd> <kbd>RGB</kbd><br>
@@ -88,7 +91,23 @@ For 6‑DoF datasets, a short GT source note is included in prose.
 
 - **CAEVL** (arXiv 2025) — high‑altitude UAV↔satellite retrieval with non‑nadir views and artifacts.<br>
   <kbd>VPR</kbd> <kbd>2-3DoF</kbd> <kbd>real</kbd> <kbd>UAV↔sat</kbd> <kbd>RGB</kbd><br>
-  [\[arXiv\]](https://arxiv.org/abs/2512.02737) · [\[Project\]](https://tristan-amadei.github.io/caevl)<br>
+  [\[arXiv\]](https://arxiv.org/abs/2512.02737) · [\[Project\]](https://tristan-amadei.github.io/caevl) · [\[Dataset\]](https://zenodo.org/records/19223815) (password by email)<br>
+
+- **ThermalGen satellite‑aerial RGB‑T** (NeurIPS 2025) — aligned thermal and satellite map mosaics (DJI day, Bosonplus day/night, Boson night) for thermal↔satellite training and localization.<br>
+  <kbd>VPR</kbd> <kbd>TRN</kbd> <kbd>2-3DoF</kbd> <kbd>real</kbd> <kbd>UAV↔sat</kbd> <kbd>thermal</kbd><br>
+  [\[arXiv\]](https://arxiv.org/abs/2509.24878) · [\[Project\]](https://xjh19971.github.io/ThermalGen) · [\[Dataset\]](https://huggingface.co/datasets/xjh19972/ThermalGen-Dataset)<br>
+
+- **AE‑VPR (QD01/QD02)** (arXiv 2026) — nadir UAV queries over rural Qingdao at 100–650 m (814 + 470 images) with multi‑date satellite maps; two synthetic sets (CT01/02) included.<br>
+  <kbd>VPR</kbd> <kbd>2-3DoF</kbd> <kbd>real</kbd> <kbd>UAV↔sat</kbd> <kbd>RGB</kbd><br>
+  [\[arXiv\]](https://arxiv.org/abs/2602.23872) · [\[Project\]](https://github.com/VictoireWood/AE-VPR) · [\[Dataset\]](https://pan.baidu.com/s/1BkaELLkf6qgfYrB-U-h4dQ?pwd=3vbh)<br>
+
+- **AirLock+** (WACV 2026) — 7 flights over Austin (21.5 km, 118–452 m) with nadir video, per‑frame GPS and aligned Mapbox/OSM/NAIP maps; car GPS for target geolocation on five. No camera orientation.<br>
+  <kbd>VPR</kbd> <kbd>TRN</kbd> <kbd>2-3DoF</kbd> <kbd>real</kbd> <kbd>UAV↔sat</kbd> <kbd>RGB</kbd><br>
+  [\[CVF\]](https://openaccess.thecvf.com/content/WACV2026/papers/Deng_AirLock_Scaling_UAV-to-Satellite_Image_Registration_for_Target_Geolocalization_and_Geospatial_WACV_2026_paper.pdf) · [\[Project\]](https://airlock-wacv2026.github.io/) · [\[Dataset\]](https://huggingface.co/datasets/zhiyundeng/AirLock-WACV2026)<br>
+
+- **MAFS / SWA‑PF** (arXiv 2025) — multi‑altitude (100–500 m) UAV flight segments with GPS and semantic satellite maps; only 3 of 15 sites released so far (4 GB, password 8888).<br>
+  <kbd>TRN</kbd> <kbd>2-3DoF</kbd> <kbd>real</kbd> <kbd>UAV↔sat</kbd> <kbd>RGB</kbd><br>
+  [\[arXiv\]](https://arxiv.org/abs/2509.13795) · [\[Project\]](https://github.com/YuanJiayuuu/SWA-PF) · [\[Dataset\]](https://pan.baidu.com/s/1mAgo7E3PUKMRWt2XhnNSNQ?pwd=8888)<br>
 
 ### Synthetic / digital‑twin / game
 
@@ -99,6 +118,10 @@ For 6‑DoF datasets, a short GT source note is included in prose.
 - **GTA‑UAV / Game4Loc** (AAAI 2025) — game‑rendered UAV↔satellite benchmark with large viewpoint/appearance variation.<br>
   <kbd>VPR</kbd> <kbd>TRN</kbd> <kbd>2-3DoF</kbd> <kbd>synth</kbd> <kbd>UAV↔sat</kbd> <kbd>RGB</kbd><br>
   [\[arXiv\]](https://arxiv.org/abs/2409.16925) · [\[AAAI\]](https://ojs.aaai.org/index.php/AAAI/article/view/32409) · [\[Project\]](https://yux1angji.github.io/game4loc)<br>
+
+- **KoSim‑GL** (Electronics 2026) — AirSim UAV↔satellite benchmark over Daejeon, 100–600 m, nadir + 4 oblique cameras; 2.45M drone images.<br>
+  <kbd>VPR</kbd> <kbd>2-3DoF</kbd> <kbd>synth</kbd> <kbd>UAV↔sat</kbd> <kbd>RGB</kbd><br>
+  [\[MDPI\]](https://www.mdpi.com/2079-9292/15/12/2720) · [\[Project\]](https://github.com/ahn-heejin/KoSim-GL) · [\[Dataset\]](https://huggingface.co/datasets/hhhuugging/KoSim-GL)<br>
 
 ---
 
@@ -134,6 +157,14 @@ For 6‑DoF datasets, a short GT source note is included in prose.
   <kbd>TRN</kbd> <kbd>VPR</kbd> <kbd>VO/SLAM</kbd> <kbd>6DoF-traj</kbd> <kbd>real</kbd> <kbd>aircraft↔ortho+DSM</kbd> <kbd>RGB+IMU</kbd><br>
   [\[Springer\]](https://link.springer.com/chapter/10.1007/978-3-032-37261-1_7) · [\[Project\]](https://ltc.cvg.cit.tum.de/)<br>
 
+- **AerialExtreMatch** (RA‑L 2026) — extreme‑view benchmark; localization set of 264 real UAV queries (DJI M300 RTK) against UAV‑built and satellite DOM/DSM, plus synthetic matching sets. GT: photogrammetric (Render2Loc).<br>
+  <kbd>TRN</kbd> <kbd>6DoF</kbd> <kbd>hybrid</kbd> <kbd>UAV↔ortho+DSM</kbd> <kbd>RGB</kbd><br>
+  [\[IEEE\]](https://doi.org/10.1109/LRA.2026.3673915) · [\[Project\]](https://xecades.github.io/AerialExtreMatch/) · [\[Dataset\]](https://huggingface.co/datasets/Xecades/AerialExtreMatch-Localization)<br>
+
+- **AirZoo** (ECCV 2026) — large synthetic aerial geometry corpus (19 countries, RGB + depth + poses) plus AirZoo‑Real: RTK‑tagged UAV queries with DOM/DSM and satellite references (Changsha). GT: synthetic exact / RTK (translation).<br>
+  <kbd>TRN</kbd> <kbd>VPR</kbd> <kbd>6DoF</kbd> <kbd>hybrid</kbd> <kbd>UAV↔ortho+DSM</kbd> <kbd>RGB</kbd><br>
+  [\[arXiv\]](https://arxiv.org/abs/2604.26567) · [\[Project\]](https://nudt-sawlab.github.io/AirZoo/) · [\[Dataset\]](https://huggingface.co/datasets/choyaa/AirZoo-Data) · [\[AirZoo‑Real\]](https://huggingface.co/datasets/RingoWRW97/AirZoo-Real)<br>
+
 ### Synthetic / rendered
 
 - **MatrixCity** (ICCV 2023) — large‑scale synthetic city (28 km², UE5) with 67k aerial + 452k street images; exact poses, depth, normals. Designed for neural rendering but aerial subset useful for localization training.<br>
@@ -143,6 +174,30 @@ For 6‑DoF datasets, a short GT source note is included in prose.
 - **UAVD4L** (3DV 2024) — rendered 6‑DoF UAV localization against 3D models/DSMs (includes LoD extension). GT: synthetic exact.<br>
   <kbd>TRN</kbd> <kbd>VPR</kbd> <kbd>6DoF</kbd> <kbd>synth</kbd> <kbd>UAV↔LoD</kbd> <kbd>RGB</kbd><br>
   [\[arXiv\]](https://arxiv.org/abs/2401.05971) · [\[IEEE\]](https://www.computer.org/csdl/proceedings-article/3dv/2024/624500b574/1XIqBZFkKju) · [\[Project\]](https://github.com/RingoWRW/UAVD4L)<br>
+
+- **MovingDrone / OrthoTrack** (ECCV 2026) — rendered UAV video over 21 Berlin regions (194 sequences, 343k frames, 64–1,183 m) with multi‑year orthophotos and DSMs. GT: synthetic exact.<br>
+  <kbd>TRN</kbd> <kbd>VO/SLAM</kbd> <kbd>6DoF</kbd> <kbd>synth</kbd> <kbd>UAV↔ortho+DSM</kbd> <kbd>RGB</kbd><br>
+  [\[arXiv\]](https://arxiv.org/abs/2606.25245) · [\[Project\]](https://orthotrack.ethz.ch/) · [\[Code\]](https://github.com/cvg/orthotrack)<br>
+
+- **SkyReg** (ECCV 2026) — pixel‑wise drone↔satellite geo‑registration with per‑pixel lat/lon, metric depth and 6‑DoF poses; >100k Google Earth‑rendered drone views. GT: render poses + LiDAR/SfM depth.<br>
+  <kbd>TRN</kbd> <kbd>6DoF</kbd> <kbd>synth</kbd> <kbd>UAV↔sat</kbd> <kbd>RGB</kbd><br>
+  [\[arXiv\]](https://arxiv.org/abs/2608.28891) · [\[Project\]](https://github.com/dshatwell23/skyreg-dataset) · [\[Dataset\]](https://www.crcv.ucf.edu/data1/SkyReg/)<br>
+
+- **PiLoT** (CVPR 2026) — million‑scale synthetic UAV trajectories with RGB, depth and exact poses for direct registration to geo‑referenced 3D maps; varied weather and lighting. GT: synthetic exact.<br>
+  <kbd>TRN</kbd> <kbd>6DoF</kbd> <kbd>synth</kbd> <kbd>UAV↔mesh</kbd> <kbd>RGB</kbd><br>
+  [\[arXiv\]](https://arxiv.org/abs/2603.20778) · [\[Project\]](https://nudt-sawlab.github.io/PiLoT/) · [\[Code\]](https://github.com/nudt-sawlab/PiLoT) · [\[Dataset\]](https://huggingface.co/datasets/choyaa/PiLoT-data)<br>
+
+- **Sky2Ground** (arXiv 2026) — 51 sites with co‑registered satellite, aerial (200–800 m) and ground renders with depth and poses, plus real web images.<br>
+  <kbd>TRN</kbd> <kbd>6DoF</kbd> <kbd>hybrid</kbd> <kbd>UAV↔sat</kbd> <kbd>RGB</kbd><br>
+  [\[arXiv\]](https://arxiv.org/abs/2603.13740) · [\[Project\]](https://sky2ground2026.github.io/sky2ground/) · [\[Dataset\]](https://huggingface.co/datasets/letsGoBlind/Sky2Ground)<br>
+
+---
+
+## Vector-map Localization (UAV↔map)
+
+- **UAV2MAP / VecMapLocNet** (ISPRS J. 2025) — UAV views over seven cities localized against vectorized maps (imagery reportedly from Google Earth flight simulation), plus a real‑scene test set.<br>
+  <kbd>TRN</kbd> <kbd>2-3DoF</kbd> <kbd>hybrid</kbd> <kbd>UAV↔map</kbd> <kbd>RGB</kbd><br>
+  [\[ISPRS\]](https://doi.org/10.1016/j.isprsjprs.2025.04.009) · [\[Project\]](http://map.geovisuallocalization.com/index.html) · [\[Dataset\]](https://pan.baidu.com/s/15ns9nzwidcEcxLxqake5Ug?pwd=rn8j)<br>
 
 ---
 
@@ -157,10 +212,6 @@ For 6‑DoF datasets, a short GT source note is included in prose.
 - **Blackbird** (ISER 2018) — aggressive indoor VIO flights with high‑rate motion‑capture GT.<br>
   <kbd>VO/SLAM</kbd> <kbd>6DoF-traj</kbd> <kbd>real</kbd> <kbd>RGB+IMU</kbd><br>
   [\[arXiv\]](https://arxiv.org/abs/1810.01987) · [\[Springer\]](https://link.springer.com/chapter/10.1007/978-3-030-33950-0_12) · [\[Dataset\]](http://blackbird-dataset.mit.edu/)<br>
-
-- **UZH‑FPV Drone Racing** (ICRA 2019) — high‑speed racing sequences with RGB + event camera + IMU.<br>
-  <kbd>VO/SLAM</kbd> <kbd>6DoF-traj</kbd> <kbd>real</kbd> <kbd>RGB+IMU</kbd> <kbd>events</kbd><br>
-  [\[IEEE\]](https://ieeexplore.ieee.org/document/8793887/) · [\[Dataset\]](https://fpv.ifi.uzh.ch/)<br>
 
 - **VID Dataset** (arXiv 2021) — visual‑inertial‑dynamical multirotor flights with external‑force GT.<br>
   <kbd>VO/SLAM</kbd> <kbd>6DoF-traj</kbd> <kbd>real</kbd> <kbd>RGB+IMU</kbd><br>
@@ -186,6 +237,46 @@ For 6‑DoF datasets, a short GT source note is included in prose.
   <kbd>VO/SLAM</kbd> <kbd>VPR</kbd> <kbd>TRN</kbd> <kbd>6DoF-traj</kbd> <kbd>real</kbd> <kbd>RGB+LiDAR+IMU</kbd><br>
   [\[arXiv\]](https://arxiv.org/abs/2507.22412) · [\[CVF\]](https://openaccess.thecvf.com/content/ICCV2025/html/Wang_UAVScenes_A_Multi-Modal_Dataset_for_UAVs_ICCV_2025_paper.html) · [\[Project\]](https://github.com/sijieaaa/UAVScenes)<br>
 
+- **InGVIO Fixed‑Wing** (arXiv 2022) — fixed‑wing flights (easy/medium/hard) with stereo vision, IMU and raw GNSS as ROS bags; download password in the project README.<br>
+  <kbd>VO/SLAM</kbd> <kbd>6DoF-traj</kbd> <kbd>real</kbd> <kbd>RGB+IMU</kbd><br>
+  [\[arXiv\]](https://arxiv.org/abs/2210.15145) · [\[Project\]](https://github.com/ChangwuLiu/InGVIO) · [\[Dataset\]](https://cloud.tsinghua.edu.cn/d/65ecf6768563421faaed/)<br>
+
+- **M3ED** (CVPRW 2023) — multi‑platform event dataset incl. quadrotor flights (indoor, outdoor, forest) with stereo events, frame cameras, LiDAR and IMU.<br>
+  <kbd>VO/SLAM</kbd> <kbd>6DoF-traj</kbd> <kbd>real</kbd> <kbd>RGB+LiDAR+IMU</kbd> <kbd>events</kbd><br>
+  [\[CVF\]](https://openaccess.thecvf.com/content/CVPR2023W/EventVision/html/Chaney_M3ED_Multi-Robot_Multi-Sensor_Multi-Environment_Event_Dataset_CVPRW_2023_paper.html) · [\[Project\]](https://m3ed.io/) · [\[Dataset\]](https://m3ed.io/download/)<br>
+
+- **MultiFly** (arXiv 2026) — low‑altitude (30/50 m) UAV flights over four suburban scenes with RGB, thermal, LiDAR, radar, RTK/INS poses and semantic labels; 17k synchronized samples.<br>
+  <kbd>VO/SLAM</kbd> <kbd>6DoF-traj</kbd> <kbd>real</kbd> <kbd>RGB+LiDAR+IMU</kbd> <kbd>thermal</kbd><br>
+  [\[arXiv\]](https://arxiv.org/abs/2610.10359) · [\[Project\]](https://markus-42.github.io/multifly/) · [\[Dataset\]](https://huggingface.co/datasets/Fraunhofer-IVI-Ingolstadt/MultiFly)<br>
+
+- **PanoAir** (arXiv 2026) — panoramic UAV visual‑inertial SLAM: 17 sequences (15.8 km, day/night) with dual‑fisheye 30 Hz, IMU 1 kHz and RTK trajectories.<br>
+  <kbd>VO/SLAM</kbd> <kbd>6DoF-traj</kbd> <kbd>real</kbd> <kbd>RGB+IMU</kbd><br>
+  [\[arXiv\]](https://arxiv.org/abs/2604.00852) · [\[Project\]](https://github.com/YYWumm/PanoAir) · [\[Dataset\]](https://drive.google.com/drive/folders/1bpEvIG8duxgAJkuRhN4_eMlmg634q-1l)<br>
+
+- **SMARTNav** (ISPRS Annals 2025) — stereo visual‑inertial sequences from aerial and ground robots (indoor, greenhouse, outdoor) with RTK or motion‑capture GT.<br>
+  <kbd>VO/SLAM</kbd> <kbd>6DoF-traj</kbd> <kbd>real</kbd> <kbd>RGB+IMU</kbd><br>
+  [\[ISPRS\]](https://isprs-annals.copernicus.org/articles/X-2-W2-2025/149/2025/) · [\[Dataset\]](https://saxionmechatronics.github.io/smartnav-dataset/)<br>
+
+- **ForVis** (arXiv 2026) — stereo‑inertial quadrotor flights over meadow, above and under forest canopy (12 sequences); RTK GT for the 6 open and above‑canopy flights, loop closure only under canopy.<br>
+  <kbd>VO/SLAM</kbd> <kbd>6DoF-traj</kbd> <kbd>real</kbd> <kbd>RGB+IMU</kbd><br>
+  [\[arXiv\]](https://arxiv.org/abs/2609.35482) · [\[Dataset\]](https://drive.google.com/drive/folders/1T3nJRqQwyy-msXUD_-oBVeV6XnQXUZ76)<br>
+
+- **EvMAPPER** (ICRA 2025) — downward‑looking event + RGB + IMU flights at 35–40 m, day and night; built for orthomapping, GNSS positions only (no pose GT).<br>
+  <kbd>VO/SLAM</kbd> <kbd>6DoF-traj</kbd> <kbd>real</kbd> <kbd>RGB+IMU</kbd> <kbd>events</kbd><br>
+  [\[arXiv\]](https://arxiv.org/abs/2409.18120) · [\[IEEE\]](https://doi.org/10.1109/icra55743.2025.11128544) · [\[Project\]](https://evmapper.fcladera.com) · [\[Dataset\]](https://tnl.treescope.org/EvMAPPER/)<br>
+
+- **FWAF‑VID** (RA‑L 2025) — aggressive flapping‑wing visual‑inertial flights, outdoor (RTK) and indoor; downloads on Quark cloud with a partial Google Drive mirror.<br>
+  <kbd>VO/SLAM</kbd> <kbd>6DoF-traj</kbd> <kbd>real</kbd> <kbd>RGB+IMU</kbd><br>
+  [\[IEEE\]](https://doi.org/10.1109/LRA.2025.3560856) · [\[Project\]](https://github.com/JizhouJiang-HITSZ/FWAF-VID)<br>
+
+- **KARI VTOL** (KSAS 2024) — multicopter nadir visual‑inertial flight with radar altimeter and LiDAR; a single ROS bag. GT: RTK GNSS.<br>
+  <kbd>VO/SLAM</kbd> <kbd>6DoF-traj</kbd> <kbd>real</kbd> <kbd>RGB+LiDAR+IMU</kbd><br>
+  [\[KSAS abstract, Korean, p. 202\]](https://ksas.or.kr/proceedings/2024b/data/2024%EB%85%84%EB%8F%84%EC%B6%94%EA%B3%84%ED%95%99%EC%88%A0%EB%8C%80%ED%9A%8C_%EB%85%BC%EB%AC%B8%EC%A7%91_All_v2.pdf) · [\[Dataset\]](https://zenodo.org/records/13937484)<br>
+
+- **FIReStereo** (RA‑L 2025) — stereo thermal drone flights in forests, including poor visibility, with LiDAR and IMU; built for depth perception, pose reference from SLAM (no RTK).<br>
+  <kbd>VO/SLAM</kbd> <kbd>6DoF-traj</kbd> <kbd>real</kbd> <kbd>thermal</kbd><br>
+  [\[arXiv\]](https://arxiv.org/abs/2409.07715) · [\[IEEE\]](https://doi.org/10.1109/LRA.2025.3536278) · [\[Project\]](https://firestereo.github.io) · [\[Dataset\]](https://github.com/firestereo/firestereo)<br>
+
 ### Synthetic / sim
 
 - **Mid‑Air** (CVPRW 2019) — synthetic low‑altitude drone VO/SLAM sequences with dense GT.<br>
@@ -195,6 +286,18 @@ For 6‑DoF datasets, a short GT source note is included in prose.
 - **TartanAir** (IROS 2020) — large photorealistic sim VO/SLAM benchmark (30 env, 1037 sequences).<br>
   <kbd>VO/SLAM</kbd> <kbd>6DoF-traj</kbd> <kbd>synth</kbd> <kbd>RGB</kbd><br>
   [\[arXiv\]](https://arxiv.org/abs/2003.14338) · [\[IEEE\]](https://ieeexplore.ieee.org/document/9341801/) · [\[Dataset\]](http://theairlab.org/tartanair-dataset)<br>
+
+---
+
+## FPV Drone Racing
+
+- **UZH‑FPV Drone Racing** (ICRA 2019) — high‑speed racing sequences with RGB + event camera + IMU.<br>
+  <kbd>VO/SLAM</kbd> <kbd>6DoF-traj</kbd> <kbd>real</kbd> <kbd>RGB+IMU</kbd> <kbd>events</kbd><br>
+  [\[IEEE\]](https://ieeexplore.ieee.org/document/8793887/) · [\[Dataset\]](https://fpv.ifi.uzh.ch/)<br>
+
+- **TII Drone Racing / Race Against the Machine** (RA‑L 2024) — autonomous and human‑piloted racing flights (over 21 m/s) with camera, IMU, control inputs, battery voltage and labelled gates. GT: motion capture.<br>
+  <kbd>VO/SLAM</kbd> <kbd>6DoF-traj</kbd> <kbd>real</kbd> <kbd>RGB+IMU</kbd><br>
+  [\[IEEE\]](https://doi.org/10.1109/LRA.2024.3371288) · [\[Project\]](https://github.com/tii-racing/drone-racing-dataset)<br>
 
 ---
 
@@ -238,6 +341,15 @@ For 6‑DoF datasets, a short GT source note is included in prose.
 - **WHU‑PA3D** (ISPRS 2025) — real planetary‑analog field dataset (Qaidam Basin) with handheld LiDAR + UAV imagery.<br>
   <kbd>VO/SLAM</kbd> <kbd>6DoF-traj</kbd> <kbd>real</kbd> <kbd>RGB+LiDAR+IMU</kbd><br>
   [\[ISPRS\]](https://doi.org/10.5194/isprs-archives-XLVIII-G-2025-725-2025)<br>
+
+---
+
+## Related (out of scope)
+
+Not aerial localization in the sense used above, listed for reference.
+
+- **CS‑Wild‑Places / HOTFormerLoc** (CVPR 2025) — lidar place recognition with ground queries against aerial lidar maps in four dense forests. Relevant only for dense‑forest VPR.<br>
+  [\[arXiv\]](https://arxiv.org/abs/2503.08140) · [\[Project\]](https://csiro-robotics.github.io/HOTFormerLoc/) · [\[Dataset\]](https://data.csiro.au/collection/csiro:64896)<br>
 
 ---
 
